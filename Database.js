@@ -15,15 +15,22 @@ async function main(){
     const database = {
         name: "MongoDB",
         type: "Database",
-        
     };
 
-    const insertResult = await collection.insertMany([database]);
-    console.log('Inserted documents =>', insertResult);
+    // const insertResult = await collection.insertMany([database]);
+    // console.log('Inserted documents =>', insertResult);
+    
     // read
     const findResult = await collection.find({}).toArray();
     console.log("Found documents =>", findResult);
+
+    // const updateResult = await collection.updateOne({ name: "MongoDB" }, { $set: { type: "NoSQL Database" } });
+    // console.log('Updated documents =>', updateResult);
+
+    // const deleteResult = await collection.deleteMany([{ name: "MongoDB" }]);
+    // console.log('Deleted documents =>', deleteResult);
     return "done.";
+
 
     
 }
